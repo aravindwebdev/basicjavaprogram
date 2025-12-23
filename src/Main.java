@@ -8,5 +8,10 @@ public class Main {
         System.out.println("Using inBuilt: "+ StringReversal.stringReverseInBuilt(s1));
         System.out.println("Without Using inBuilt: "+ StringReversal.stringReverseImpl(s1));
 
+        String s2 = "madhjdam";
+        System.out.println("Palindrome check");
+        System.out.println("Using inBuilt: "+ PalindromeCheck.isPalindromeInBuilt(s2));
+        System.out.println("Without using inBuilt: "+ PalindromeCheck.isPalindromeImpl(s2));
+
     }
 }
